@@ -1,0 +1,36 @@
+//Example:  Write a program to display the given number in words as follows from starting order
+public class D6 {
+    public static void main(String[] args) {
+      Scanner sc=new Scanner(System.in);
+      int n=sc.nextInt();
+      int d=(int)Math.log10(n);
+      while(n>0){
+        int r=n / (int)Math.pow(10,d);
+        switch(r)
+      {
+        case 1: System.out.println("One");
+                break;
+        case 2: System.out.println("Two");
+                break;
+        case 3: System.out.println("Three");
+                break;
+        case 4: System.out.println("Four");
+                break;
+        case 5: System.out.println("Five");
+                break;
+        case 6: System.out.println("Six");
+                break;
+        case 7: System.out.println("Seven");
+                break;
+        case 8: System.out.println("Eight");
+                break;
+        case 9: System.out.println("Nine");
+                break;
+        default:
+        System.out.println("Invalid number");
+      }
+      n=n % (int)Math.pow(10,d);
+      d--;
+      }
+    }
+}
